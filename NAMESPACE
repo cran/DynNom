@@ -1,23 +1,63 @@
-importFrom("stats", "confint", "na.omit", "get_all_vars", "predict", "qnorm", "qt", "median", "terms", "quantile", "sd", "time", "update", "plogis", "vcov")
-importFrom("utils", "tail", "data")
-importFrom("compare", "compare")
-importFrom("BBmisc", "is.error")
-importFrom("rms", "survest")
-importFrom("plotly", "plotlyOutput", "renderPlotly", "ggplotly")
-
-import(ggplot2)
-import(shiny)
-import(stargazer)
-import(survival)
-import(dplyr)
-import(magrittr)
-
 export(DynNom)
-export(DynNom.core)
-export(DynNom.surv)
 export(DNbuilder)
-export(DNbuilder.core)
-export(DNbuilder.surv)
-export(getclass.DN)
-export(getpred.DN)
-export(getdata.DN)
+
+# stats
+importFrom(
+  stats, family, formula, getCall, model.frame,
+  na.omit, plogis, predict, qnorm, sd, setNames,
+  terms, update
+)
+
+# shiny
+importFrom(
+  shiny, actionButton, bootstrapPage, br,
+  eventReactive, fluidPage, helpText, mainPanel,
+  numericInput, observe, observeEvent, plotOutput,
+  reactive, reactiveValues, renderPlot, renderPrint,
+  renderTable, renderUI, runApp, showNotification,
+  sidebarLayout, sidebarPanel, stopApp, tabPanel,
+  tableOutput, tabsetPanel, titlePanel, uiOutput,
+  verbatimTextOutput, tags, HTML
+)
+
+# ggplot2
+importFrom(
+  ggplot2, aes, coord_cartesian, element_blank,
+  element_text, geom_errorbar, geom_point,
+  geom_step, ggplot, labs, theme, theme_bw,
+  xlim, ylim
+)
+
+# plotly
+importFrom(plotly, ggplotly, plotlyOutput, renderPlotly)
+
+# later
+importFrom(later, later)
+
+S3method(get_data, default)
+S3method(get_data, lmerMod)
+S3method(get_data, rms)
+S3method(get_pred, Glm)
+S3method(get_pred, coxph)
+S3method(get_pred, cph)
+S3method(get_pred, default)
+S3method(get_pred, gam)
+S3method(get_pred, glm)
+S3method(get_pred, lm)
+S3method(get_pred, lmerMod)
+S3method(get_pred, lrm)
+S3method(get_pred, ols)
+S3method(get_pred_surv_curv, coxph)
+S3method(get_pred_surv_curv, cph)
+S3method(get_range, Glm)
+S3method(get_range, coxph)
+S3method(get_range, cph)
+S3method(get_range, default)
+S3method(get_range, glm)
+S3method(get_range, lm)
+S3method(get_range, lmerMod)
+S3method(get_range, lrm)
+S3method(get_range, ols)
+S3method(get_summary, default)
+S3method(get_summary, lmerMod)
+S3method(get_summary, rms)

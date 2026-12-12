@@ -1,15 +1,27 @@
 Package: DynNom
 Type: Package
 Title: Visualising Statistical Models using Dynamic Nomograms
-Version: 5.1
-Author: Amirhossein Jalali, Davood Roshan, Alberto Alvarez-Iglesias, John Newell
-Maintainer: Amirhossein Jalali <amir.jalali@ul.ie>
-Description: Demonstrate the results of a statistical model object as a dynamic nomogram in an RStudio panel or web browser. The package provides two generics functions: DynNom, which display statistical model objects as a dynamic nomogram; DNbuilder, which builds required scripts to publish a dynamic nomogram on a web server such as the <https://www.shinyapps.io/>. Current version of 'DynNom' supports stats::lm, stats::glm, survival::coxph, rms::ols, rms::Glm, rms::lrm, rms::cph, and mgcv::gam model objects.
+Version: 6.0
+Authors@R: c(person("Amirhossein", "Jalali", role = c("aut", "cre"), email = "amir.jalali@ul.ie"),
+    person("Kishor", "Das", role = "aut"),
+    person("Davood", "Roshan", role = "aut"),
+    person("Alberto", "Alvarez-Iglesias", role = "aut"),
+    person("John", "Newell", role = "aut"))
+Description: Visualises the results of statistical models as dynamic nomograms through an interactive web-based interface. The package provides two generic functions: DynNom(), which displays statistical model objects as dynamic nomograms, and DNbuilder(), which generates the scripts required to deploy a dynamic nomogram on a Shiny hosting platform, such as 'shinyapps.io' or on a self-hosted Shiny Server. The current version of the package supports linear models, generalised linear models, Cox proportional hazards models, generalised additive models, and linear mixed-effects models. 
 License: GPL-2
-Imports: magrittr, shiny, ggplot2 (> 2.1.0), plotly, stargazer, dplyr,
-        compare, BBmisc, broom, rms, survival
-Suggests: mgcv
+Encoding: UTF-8
+Depends: R (>= 4.3.0)
+Imports: stats, shiny, ggplot2 (> 2.1.0), plotly, broom, broom.mixed,
+        cli, reformulas, later
+Suggests: survival, rms, lme4, mgcv
+Config/roxygen2/version: 8.1.2
 NeedsCompilation: no
-Packaged: 2024-06-07 11:10:15 UTC; amirjalali
+Packaged: 2026-12-12 12:49:46 UTC; amirjalali
+Author: Amirhossein Jalali [aut, cre],
+  Kishor Das [aut],
+  Davood Roshan [aut],
+  Alberto Alvarez-Iglesias [aut],
+  John Newell [aut]
+Maintainer: Amirhossein Jalali <amir.jalali@ul.ie>
 Repository: CRAN
-Date/Publication: 2024-06-07 12:20:21 UTC
+Date/Publication: 2026-12-12 14:00:02 UTC
